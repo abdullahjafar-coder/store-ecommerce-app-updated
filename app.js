@@ -1,5 +1,5 @@
 // Paste your Supabase Project URL and anon (public) key here. Never use the service_role key.
-const URL_ = "kbyphyoguxffxasuqlrr", KEY = "eu-central-1";
+const URL_ = "kbyphyoguxffxasuqlrr", KEY = "sb_publishable_fhZ9yNKhdqx5li3J5ynZgQ_eq0krxDz";
 const view = document.getElementById("view");
 if (URL_.startsWith("PASTE")) view.textContent = "Setup needed: add your Supabase URL and key in app.js.";
 const db = URL_.startsWith("PASTE") ? null : supabase.createClient(URL_, KEY);
